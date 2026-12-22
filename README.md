@@ -61,6 +61,3 @@
 - .dockerignore
 - deploy.sh
 
-Репозиторий: https://github.com/lososfoul/shvirtd-example-python
-
-Задачи 2, 4 и 5 не выполнялись.
